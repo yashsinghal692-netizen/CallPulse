@@ -1,0 +1,6 @@
+{
+  "name": "CallPulse",
+  "description": "Peak-volume call center QA, compliance flagging, line-level rubric scoring, and 2+1 agent coaching command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
